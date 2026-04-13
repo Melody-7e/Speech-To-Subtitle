@@ -1,0 +1,3 @@
+*.bin      filter=lfs     diff=lfs     merge=lfs     binary
+*.dll      filter=lfs     diff=lfs     merge=lfs     binary
+*.wav      filter=lfs     diff=lfs     merge=lfs     binary
